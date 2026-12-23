@@ -1,0 +1,15 @@
+# the art belongs to Hackaday: download it, don't commit it
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.part
+
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.old.py
+.DS_Store
+.claude*
