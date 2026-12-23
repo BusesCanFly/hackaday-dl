@@ -3,6 +3,10 @@
 
 Download [Hackaday](https://hackaday.com)'s custom article art, sorted by darkness and colour. Made for screensavers and wallpapers.
 
+<p align="center">
+  <img src="gallery.jpg" alt="A grid of Hackaday art: one row per colour, dark to light" width="720">
+</p>
+
 About 1,550 pieces as of December 2026: 350 dark, 886 medium, 314 light.
 
 ## Prerequisites
@@ -60,4 +64,4 @@ Hackaday reuses some drawings, sometimes recoloured or with a detail swapped. Fo
 
 ## Credit
 
-The art belongs to [Hackaday](https://hackaday.com) and its artists, mostly [Joe Kim](https://hackaday.com/2017/12/05/joe-kim-where-technology-and-art-collide/). None of it is in this repo.
+The art belongs to [Hackaday](https://hackaday.com) and its artists, mostly [Joe Kim](https://hackaday.com/2017/12/05/joe-kim-where-technology-and-art-collide/). The only copies in this repo are the thumbnails in `gallery.jpg`.

@@ -4,6 +4,7 @@
 *.png
 *.gif
 *.webp
+!/gallery.jpg
 *.part
 
 env/
